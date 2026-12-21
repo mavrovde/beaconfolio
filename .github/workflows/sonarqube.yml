@@ -114,7 +114,7 @@ jobs:
         run: bash scripts/run_frontend_suites.sh --coverage
 
       - name: Analyze with SonarQube
-        uses: SonarSource/sonarqube-scan-action@v8
+        uses: SonarSource/sonarqube-scan-action@v9
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }} # PR decoration
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
